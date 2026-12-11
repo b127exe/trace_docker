@@ -32,3 +32,8 @@ node_modules
 # VitePress
 **/.vitepress/dist
 **/.vitepress/cache
+
+# local-only / regenerable (not for the fork)
+custom.env
+compose.custom.yaml
+local-apps/
