@@ -30,7 +30,7 @@ Walk through the sections sequentially if you're onboarding from scratch, or jum
 
 ## Understanding Frappe Docker Architecture
 
-Frappe Docker provides a comprehensive containerized environment for developing and deploying Frappe/ERPNext applications. It uses a **multi-service architecture** that handles everything from web serving to background job processing.
+Frappe Docker provides a comprehensive containerized environment for developing and deploying Frappe/Trace ERP applications. It uses a **multi-service architecture** that handles everything from web serving to background job processing.
 
 ### Core Services
 
@@ -87,7 +87,7 @@ Four predefined Dockerfiles are available, each serving different use cases:
 - **images/bench/** - Sets up only the Bench CLI for development or debugging; does not include runtime services
 - **images/custom/** - Multi-purpose Python backend built from plain Python base image; installs apps from `apps.json`; suitable for **production** and testing; ideal when you need control over Python/Node versions
 - **images/layered/** - Same final contents as `custom` but based on prebuilt images from Docker Hub; faster builds for production when using Frappe-managed dependency versions
-- **images/production/** - Installs only Frappe and ERPNext (not customizable with `apps.json`); best for **quick starts or exploration**; for real deployments, use `custom` or `layered`
+- **images/production/** - Installs only Frappe and Trace ERP (not customizable with `apps.json`); best for **quick starts or exploration**; for real deployments, use `custom` or `layered`
 
 > **Note:** For detailed build arguments and advanced configuration options, see [docs/02-setup/01-overview.md](02-setup/01-overview.md).
 
@@ -231,7 +231,7 @@ development/
 ├── frappe-bench/           # Your actual Frappe installation
 │   ├── apps/              # All installed Frappe applications
 │   │   ├── frappe/        # Core framework (don't modify directly)
-│   │   ├── erpnext/       # ERPNext application (if installed)
+│   │   ├── erpnext/       # Trace ERP application (if installed)
 │   │   └── my_custom_app/ # Your custom apps (edit freely)
 │   ├── sites/             # Multi-tenant sites
 │   │   ├── development.localhost/     # Default dev site
@@ -346,7 +346,7 @@ See [Fork management best practices](11-how-to/08-fork-management.md) for settin
 
 ### 1. Quick Test (5 minutes)
 
-**Goal:** Try Frappe/ERPNext without any local setup
+**Goal:** Try Frappe/Trace ERP without any local setup
 
 ```bash
 # Clone and run
@@ -385,7 +385,7 @@ python installer.py
 
 # Follow prompts:
 # - Site name: development.localhost
-# - Install ERPNext: Yes
+# - Install Trace ERP: Yes
 # - Version: version-15
 
 # Start development server
@@ -487,7 +487,7 @@ See [Framework comparisons](13-explanation/06-framework-comparisons.md) for Frap
 
 ### Official Documentation
 
-See [Official documentation](12-reference/index.md#official-documentation) for Frappe, ERPNext, and Docker documentation.
+See [Official documentation](12-reference/index.md#official-documentation) for Frappe, Trace ERP, and Docker documentation.
 
 ### Key Files in This Repository
 

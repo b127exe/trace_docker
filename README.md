@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="docs/public/frappe-docker.png" alt="Frappe Docker" width="80" />
-  <h1>Frappe Docker</h1>
-  <p>Docker images and orchestration for Frappe applications.</p>
+  <img src="docs/public/frappe-docker.png" alt="Trace Docker" width="80" />
+  <h1>Trace Docker</h1>
+  <p>Docker images and orchestration for Trace ERP.</p>
   <p>
     <a href="https://github.com/frappe/frappe_docker/actions/workflows/core-build-stable.yml">
       <img src="https://img.shields.io/github/actions/workflow/status/frappe/frappe_docker/core-build-stable.yml?branch=main&label=Build%20Stable" alt="Build Stable" />
@@ -17,17 +17,21 @@
 
 ## What is this?
 
-This repository is the official container setup for Frappe applications.
+This repository is the container setup for **Trace ERP** (built on the Frappe framework).
 
-It provides Docker images, Compose configurations, and documentation for running Frappe applications, including ERPNext, CRM, Helpdesk, and other Frappe apps, in containers.
+It provides Docker images, Compose configurations, and documentation for running Trace ERP and other Frappe apps, in containers.
 
 Use it if you want to:
 
-- run ERPNext, CRM, Helpdesk, or other Frappe apps with Docker
+- run Trace ERP or other Frappe apps with Docker
 - start from a quick demo setup
 - use production-ready Docker images and Compose setups
 - build custom app images
-- deploy and operate Frappe in production
+- deploy and operate Trace ERP in production
+
+> **📚 End-to-end setup guide:** see [`DEPLOYMENT.md`](DEPLOYMENT.md) for complete development and
+> production instructions (including the `trace:develop` image and `compose.custom.yaml` workflow),
+> and [`../traceerp/AGENTS.md`](../traceerp/AGENTS.md) for repository rules.
 
 ## Repository Structure
 
@@ -79,19 +83,19 @@ Documentation is gradually being organized into [Tutorials](docs/10-tutorials/in
 
 ## Demo setup
 
-The fastest way to try Frappe locally is with the single-file demo setup in `pwd.yml`.
+The fastest way to try Trace ERP locally is with the single-file demo setup in `pwd.yml`.
 
 ### Try on your environment
 
 > **⚠️ Disposable demo only**
 >
-> **This setup is intended for short-lived evaluation only.** You will not be able to install custom apps to this setup. For production deployments, custom configurations, and detailed explanations, see the full documentation.
+> **This setup is intended for short-lived evaluation only.** You will not be able to install custom apps to this setup. For production deployments, custom configurations, and detailed explanations, see [`DEPLOYMENT.md`](DEPLOYMENT.md).
 
 First clone the repo:
 
 ```sh
-git clone https://github.com/frappe/frappe_docker
-cd frappe_docker
+git clone pers:b127exe/trace_docker.git
+cd trace_docker
 ```
 
 Then run:
@@ -100,7 +104,7 @@ Then run:
 docker compose -f pwd.yml up -d
 ```
 
-Wait for a couple of minutes for ERPNext site to be created or check `create-site` container logs before opening browser on port `8080`. (username: `Administrator`, password: `admin`)
+Wait for a couple of minutes for the site to be created or check `create-site` container logs before opening browser on port `8080`. (username: `Administrator`, password: `admin`)
 
 ## Contributing
 
